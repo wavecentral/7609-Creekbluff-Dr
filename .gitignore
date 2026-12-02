@@ -36,3 +36,10 @@ exhibits/PIRC330239_DSD_Response_redacted.pdf
 
 # Bulk photo archives — working material, not published.
 exhibits/Photos-*.zip
+
+# Working intake folder: raw council correspondence (.eml) and a 55MB browser
+# HAR capture of the ABC Connect session. The HAR embeds session cookies and
+# bearer tokens and must NEVER be published. Curated extracts are copied into
+# exhibits/ instead.
+reference/
+*.har

@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How a City of Austin Code Case Reaches a Hearing — Reference</title>
+<meta name="description" content="A plain-language reference to the two hearing tracks Austin uses on property-maintenance cases: the administrative hearing before a hearing officer, and the Building and Standards Commission. Who schedules them, what each can order, how a neighbor or HOA may take part, and how to appeal.">
+<meta property="og:title" content="How a City of Austin Code Case Reaches a Hearing">
+<meta property="og:description" content="Administrative hearing vs. Building and Standards Commission: jurisdiction, scheduling, orders, penalties, public participation and appeals.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300;0,8..60,400;0,8..60,600;1,8..60,400&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1a1a1a;--ink-2:#4a4a4a;--ink-3:#6e6e6e;--paper:#faf9f7;--paper-warm:#f3f1ec;--rule:#d4d0c8;--rule-heavy:#1a1a1a;--accent:#8b2500;--accent-hover:#a83a14;--caution-bg:#fdf8e8;--caution-border:#c9a227;--confirmed-bg:#eef4ee;--confirmed-border:#4a7c59;--unconfirmed-bg:#fef5f0;--unconfirmed-border:#c97a3a;--display:'Playfair Display',Georgia,serif;--body:'Source Serif 4',Georgia,serif;--sans:'DM Sans',-apple-system,sans-serif;--mono:'JetBrains Mono','Courier New',monospace;--text-w:680px;--wide-w:920px;--full-w:1100px}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{font-size:17px;scroll-behavior:smooth}@media(min-width:768px){html{font-size:18px}}
+body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.75;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:rgba(139,37,0,.12)}
+.container{max-width:var(--text-w);margin:0 auto;padding:0 1.25rem}
+.container--wide{max-width:var(--wide-w)}.container--full{max-width:var(--full-w)}
+.topbar{border-bottom:1px solid var(--rule);padding:.6rem 0;font-family:var(--sans);font-size:.72rem;color:var(--ink-3);letter-spacing:.04em;text-transform:uppercase}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;max-width:var(--full-w)}
+.masthead{text-align:center;padding:1.5rem 0 1.2rem;border-bottom:3px double var(--rule-heavy)}
+.masthead__title{font-family:var(--display);font-size:1.1rem;font-weight:400;letter-spacing:.35em;text-transform:uppercase;color:var(--ink)}
+.masthead__sub{font-family:var(--sans);font-size:.65rem;color:var(--ink-3);letter-spacing:.08em;text-transform:uppercase;margin-top:.25rem}
+.last-updated{font-family:var(--sans);font-size:.68rem;color:var(--ink-3);text-align:center;padding:.8rem 0;border-bottom:1px solid var(--rule)}
+.last-updated time{font-weight:600;color:var(--ink-2)}
+.hero{padding:3rem 0 2.5rem;border-bottom:1px solid var(--rule);text-align:center}
+.hero__kicker{font-family:var(--sans);font-size:.7rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--accent);margin-bottom:.75rem}
+.hero__headline{font-family:var(--display);font-size:2.6rem;font-weight:900;line-height:1.15;max-width:800px;margin:0 auto .9rem;color:var(--ink)}
+@media(max-width:600px){.hero__headline{font-size:1.8rem}}
+.hero__deck{font-family:var(--body);font-size:1.2rem;font-weight:300;line-height:1.55;color:var(--ink-2);max-width:640px;margin:0 auto 1.5rem;font-style:italic}
+.hero__byline{font-family:var(--sans);font-size:.78rem;color:var(--ink-3);line-height:1.6}
+.hero__byline strong{color:var(--ink);font-weight:600}
+article{padding:2.5rem 0 3rem}article p{margin-bottom:1.25rem}
+article p.lede{font-size:1.15rem;line-height:1.65;color:var(--ink)}
+article p.lede::first-letter{font-family:var(--display);font-size:3.8rem;float:left;line-height:.85;margin:.05em .12em 0 0;font-weight:900;color:var(--accent)}
+.section-rule{border:none;border-top:1px solid var(--rule);margin:2.5rem 0 2rem}
+h2.section-head{font-family:var(--display);font-size:1.65rem;font-weight:700;line-height:1.25;margin-bottom:1.2rem;color:var(--ink)}
+h3.sub-head{font-family:var(--sans);font-size:.85rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:.6rem;margin-top:2rem}
+.evidence-box{border-left:3px solid var(--confirmed-border);background:var(--confirmed-bg);padding:1.1rem 1.3rem;margin:1.5rem 0;border-radius:0 4px 4px 0}
+.evidence-box--caution{border-left-color:var(--caution-border);background:var(--caution-bg)}
+.evidence-box--unconfirmed{border-left-color:var(--unconfirmed-border);background:var(--unconfirmed-bg)}
+.evidence-box__label{font-family:var(--sans);font-size:.65rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-bottom:.4rem}
+.evidence-box__label--confirmed{color:var(--confirmed-border)}
+.evidence-box__label--caution{color:#a08620}
+.evidence-box__label--unconfirmed{color:var(--unconfirmed-border)}
+.evidence-box p{margin-bottom:.5rem;font-size:.92rem;line-height:1.6}.evidence-box p:last-child{margin-bottom:0}
+.pull-quote{border-top:2px solid var(--rule-heavy);border-bottom:2px solid var(--rule-heavy);padding:1.4rem 0;margin:2rem 0;text-align:center}
+.pull-quote p{font-family:var(--display);font-size:1.35rem;font-style:italic;line-height:1.45;color:var(--ink);max-width:580px;margin:0 auto}
+.testimony{border-left:3px solid var(--accent);padding:.15rem 0 .15rem 1.15rem;margin:1.1rem 0;font-style:italic;color:var(--ink);font-size:1.02rem;line-height:1.6}
+.testimony p{margin-bottom:.4rem}
+.testimony .attrib{display:block;font-style:normal;font-family:var(--sans);font-size:.74rem;letter-spacing:.03em;text-transform:uppercase;color:var(--ink-3);margin-top:.35rem}
+.timeline{margin:1.8rem 0;padding:0;list-style:none}
+.timeline li{position:relative;padding:.65rem 0 .65rem 2.2rem;border-left:2px solid var(--rule);font-size:.88rem;line-height:1.55}
+.timeline li::before{content:'';position:absolute;left:-5.5px;top:.85rem;width:9px;height:9px;border-radius:50%;background:var(--accent);border:2px solid var(--paper)}
+.timeline li.muted::before{background:var(--ink-3)}
+.timeline .tl-date{font-family:var(--sans);font-weight:700;font-size:.75rem;color:var(--accent);display:block;margin-bottom:.1rem}
+.timeline li.muted .tl-date{color:var(--ink-3)}
+.comp-table-wrap{overflow-x:auto;margin:1.5rem 0;border:1px solid var(--rule);border-radius:4px}
+.comp-table{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:.78rem}
+.comp-table thead{background:var(--paper-warm)}
+.comp-table th{padding:.6rem .8rem;text-align:left;font-weight:600;font-size:.68rem;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-2);border-bottom:2px solid var(--rule)}
+.comp-table td{padding:.55rem .8rem;border-bottom:1px solid var(--rule);vertical-align:top}
+.comp-table tr:last-child td{border-bottom:none}
+.comp-table .highlight-row{background:#fef5f0}
+.comp-table .mono{font-family:var(--mono);font-size:.74rem}
+.callout{border-left:3px solid var(--caution-border);background:var(--caution-bg);padding:1rem 1.2rem;margin:1.6rem 0;border-radius:0 4px 4px 0}
+.callout__label{font-family:var(--sans);font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#a08620;margin-bottom:.4rem}
+.callout p{font-size:.9rem;line-height:1.6;margin-bottom:.5rem}.callout p:last-child{margin-bottom:0}
+.exhibits-list{list-style:none;margin:1.2rem 0;padding:0}
+.exhibits-list li{font-family:var(--sans);font-size:.85rem;padding:.6rem .9rem;border:1px solid var(--rule);border-radius:4px;margin-bottom:.5rem;background:#fff;line-height:1.5}
+.exhibits-list a{color:var(--accent);font-weight:600;text-decoration:none;border-bottom:1px solid transparent}
+.exhibits-list a:hover{border-bottom-color:var(--accent)}
+.exhibits-list .ex-tag{font-family:var(--mono);font-size:.7rem;color:var(--ink-3);margin-right:.4rem}
+.footnotes-section{border-top:1px solid var(--rule-heavy);margin-top:3rem;padding-top:1.5rem}
+.footnotes-section h2{font-family:var(--sans);font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);margin-bottom:1rem}
+.footnotes{list-style:none;counter-reset:fn}
+.footnotes li{counter-increment:fn;font-size:.78rem;line-height:1.6;margin-bottom:.6rem;padding-left:1.8rem;position:relative;color:var(--ink-2)}
+.footnotes li::before{content:counter(fn) ".";position:absolute;left:0;font-family:var(--sans);font-weight:700;font-size:.7rem;color:var(--ink-3)}
+.footnotes li a{color:var(--accent);text-decoration:none;border-bottom:1px solid transparent;word-break:break-word}
+.footnotes li a:hover{border-bottom-color:var(--accent)}
+sup.fn-ref{font-family:var(--sans);font-size:.6rem;font-weight:700;color:var(--accent);cursor:pointer;text-decoration:none;margin-left:1px}
+sup.fn-ref a{color:var(--accent);text-decoration:none}sup.fn-ref:hover{text-decoration:underline}
+.methodology{background:var(--paper-warm);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:1.5rem;margin:2rem 0;border-radius:2px}
+.methodology h3{font-family:var(--sans);font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-2);margin-bottom:.6rem}
+.methodology p{font-size:.82rem;line-height:1.6;color:var(--ink-2);margin-bottom:.5rem}.methodology p:last-child{margin-bottom:0}
+.site-footer{border-top:3px double var(--rule-heavy);padding:1.5rem 0 2.5rem;text-align:center;font-family:var(--sans);font-size:.7rem;color:var(--ink-3);line-height:1.8}
+.site-footer a{color:var(--ink-3)}
+.progress-bar{position:fixed;top:0;left:0;width:0;height:3px;background:var(--accent);z-index:1000;transition:width .1s linear}
+@media print{.progress-bar,.topbar{display:none}body{font-size:11pt}.hero__headline{font-size:24pt}}
+.fn-backdrop{position:fixed;inset:0;z-index:1150;background:transparent;display:none}
+.fn-backdrop.is-open{display:block}
+.fn-pop{position:fixed;z-index:1200;max-width:340px;background:var(--paper);border:1px solid var(--rule);border-left:3px solid var(--accent);border-radius:5px;box-shadow:0 12px 34px rgba(0,0,0,.24);padding:.85rem 2.1rem .9rem 1rem;font-family:var(--sans);font-size:.82rem;line-height:1.55;color:var(--ink-2);display:none}
+.fn-pop.is-open{display:block}
+.fn-pop__num{font-weight:700;color:var(--accent);margin-right:.3rem}
+.fn-pop a{color:var(--accent);word-break:break-word;text-decoration:none;border-bottom:1px solid rgba(139,37,0,.35)}
+.fn-pop a:hover{border-bottom-color:var(--accent)}
+.fn-pop__close{position:absolute;top:.25rem;right:.4rem;background:none;border:none;font-size:1.15rem;line-height:1;color:var(--ink-3);cursor:pointer;padding:.15rem .35rem;border-radius:3px}
+.fn-pop__close:hover{color:var(--ink);background:rgba(0,0,0,.05)}
+sup.fn-ref a{cursor:pointer}
+@media print{.fn-pop,.fn-backdrop{display:none!important}}
+</style>
+<style>
+/* ---- Reference page ---- */
+.nav-back{font-family:var(--sans);font-size:.75rem;text-align:center;padding:.9rem 0;border-bottom:1px solid var(--rule)}
+.nav-back a{color:var(--accent);text-decoration:none;font-weight:600}
+.nav-back a:hover{text-decoration:underline}
+.toc{background:var(--paper-warm);border:1px solid var(--rule);border-radius:4px;padding:1.1rem 1.3rem;margin:2rem 0}
+.toc h4{font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);margin-bottom:.7rem}
+.toc ol{list-style:none;counter-reset:toc;margin:0;padding:0;columns:2;column-gap:1.6rem}
+@media(max-width:620px){.toc ol{columns:1}}
+.toc li{counter-increment:toc;font-family:var(--sans);font-size:.82rem;line-height:1.5;padding:.22rem 0 .22rem 1.6rem;position:relative;break-inside:avoid}
+.toc li::before{content:counter(toc);position:absolute;left:0;font-family:var(--mono);font-size:.7rem;color:var(--accent);font-weight:500}
+.toc a{color:var(--ink-2);text-decoration:none;border-bottom:1px solid transparent}
+.toc a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.track{border:1px solid var(--rule);border-top:4px solid var(--accent);border-radius:0 0 5px 5px;background:#fff;padding:1.4rem 1.5rem;margin:1.8rem 0}
+@media(max-width:600px){.track{padding:1.1rem 1.1rem}}
+.track--b{border-top-color:#1f6f3f}
+.track__k{font-family:var(--sans);font-size:.64rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:.3rem}
+.track--b .track__k{color:#1f6f3f}
+.track__t{font-family:var(--display);font-size:1.45rem;font-weight:800;line-height:1.2;margin-bottom:.2rem}
+.track__sub{font-family:var(--sans);font-size:.78rem;color:var(--ink-3);margin-bottom:1rem;line-height:1.5}
+.steps{list-style:none;counter-reset:st;margin:1rem 0 .2rem;padding:0}
+.steps li{counter-increment:st;position:relative;padding:.5rem 0 .75rem 2.5rem;font-size:.9rem;line-height:1.6;color:var(--ink-2);border-bottom:1px solid var(--rule)}
+.steps li:last-child{border-bottom:none;padding-bottom:.1rem}
+.steps li::before{content:counter(st);position:absolute;left:0;top:.55rem;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--accent);color:#fff;font-family:var(--sans);font-size:.72rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+.track--b .steps li::before{background:#1f6f3f}
+.steps strong{color:var(--ink)}
+.steps .st-meta{display:block;font-family:var(--sans);font-size:.68rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3);margin-bottom:.15rem}
+.flow-wrap{margin:2rem 0;border:1px solid var(--rule);border-radius:5px;background:#fff;padding:1rem .6rem .5rem;overflow-x:auto}
+.flow-wrap svg{display:block;min-width:660px;width:100%;height:auto;margin:0 auto}
+.flow-cap{font-family:var(--sans);font-size:.7rem;color:var(--ink-3);text-align:center;padding:.5rem 1rem .3rem;line-height:1.5}
+.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:.85rem;margin:1.5rem 0}
+@media(max-width:620px){.contact-grid{grid-template-columns:1fr}}
+.ccard{border:1px solid var(--rule);background:#fff;border-radius:4px;padding:.9rem 1rem;font-family:var(--sans);font-size:.82rem;line-height:1.55}
+.ccard__r{font-size:.62rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--ink-3);margin-bottom:.25rem}
+.ccard__n{font-family:var(--display);font-size:1.05rem;font-weight:700;color:var(--ink);line-height:1.3}
+.ccard a{color:var(--accent);text-decoration:none;word-break:break-word}
+.ccard a:hover{text-decoration:underline}
+.ccard .ccard__d{color:var(--ink-3);font-size:.75rem;margin-top:.3rem;line-height:1.45}
+.kv{font-family:var(--mono);font-size:.76rem;color:var(--ink-2)}
+.checklist{list-style:none;margin:1.1rem 0;padding:0}
+.checklist li{position:relative;padding:.4rem 0 .4rem 1.75rem;font-size:.89rem;line-height:1.6;color:var(--ink-2)}
+.checklist li::before{content:'';position:absolute;left:.1rem;top:.78rem;width:.5rem;height:.5rem;border:2px solid var(--accent);border-radius:2px}
+.checklist strong{color:var(--ink)}
+.defn{border-left:3px solid var(--rule);padding-left:1.1rem;margin:1.3rem 0;font-size:.88rem;line-height:1.6;color:var(--ink-2)}
+.defn dt{font-family:var(--sans);font-weight:700;font-size:.76rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ink);margin-top:.8rem}
+.defn dt:first-child{margin-top:0}
+.defn dd{margin:.15rem 0 0}
+</style>
+</head>
+<body>
+<div class="progress-bar" id="progressBar"></div>
+<div class="topbar"><div class="container container--full"><span>Reference &middot; How the process works</span><span>Austin, Texas &middot; District 10</span></div></div>
+<header class="masthead"><div class="container"><h1 class="masthead__title">Public Interest Report</h1><p class="masthead__sub">A Bull Creek Neighborhood Investigation</p></div></header>
+<div class="nav-back"><div class="container container--full">&#8592; <a href="index.html">Timeline &amp; dispatches</a> &nbsp;&middot;&nbsp; <a href="hearings-status.html">Where the cases stand</a> &nbsp;&middot;&nbsp; <a href="nine-violations.html">Nine Violations</a></div></div>
+<div class="last-updated"><div class="container">Reference page &middot; Compiled <time datetime="2026-12-02">December 2, 2026</time> &middot; From the City's own published procedures and Texas statute</div></div>
+
+<section class="hero"><div class="container container--wide">
+<p class="hero__kicker">Reference &middot; Not a dispatch</p>
+<h2 class="hero__headline">How a Code Case Reaches a Hearing</h2>
+<p class="hero__deck">Austin runs property-maintenance enforcement down two separate tracks, and they decide different questions. One fines a person for a violation that existed on a particular day. The other can order a building repaired, secured or torn down. This page explains both, what each can and cannot do, and exactly where a neighbor or an HOA is allowed to speak.</p>
+<div class="hero__byline">Compiled by <strong>Mark Garcia</strong>, President, Bull Creek Home Owners Association<br>Sourced to the City's published hearing procedures, Building and Standards Commission agendas, City Code and Texas Local Government Code<br>Maintained as a standing reference &middot; last revised December 2, 2026</div>
+</div></section>
+
+<article><div class="container">
+
+<p class="lede">Two of the City's enforcement tracks are about to open on 7609 Creekbluff Dr at the same time, and they are easy to confuse. Six administrative hearing citations are pending a docket date. A separate case is being prepared for the Building and Standards Commission. They are not two stages of one process, and neither is an appeal of the other. They are parallel proceedings with different decision-makers, different powers and — most important for the neighborhood — very different rules about who gets to speak.</p>
+
+<div class="callout">
+<div class="callout__label">Read this first</div>
+<p>This is a reference compiled from public sources, not legal advice, and the City controls its own procedures. Every deadline, fee and meeting detail below should be confirmed against the current notice, the posted agenda or the staff contact named for that track before anyone relies on it. Where the City's published pages disagree with each other, this page says so rather than picking one.</p>
+</div>
+
+<div class="toc">
+<h4>On this page</h4>
+<ol>
+<li><a href="#two-tracks">Why there are two tracks</a></li>
+<li><a href="#compare">The two tracks side by side</a></li>
+<li><a href="#flow">The process, in one diagram</a></li>
+<li><a href="#track-a">Track A — the administrative hearing</a></li>
+<li><a href="#track-b">Track B — the Building and Standards Commission</a></li>
+<li><a href="#public">Where the public is allowed to speak</a></li>
+<li><a href="#notarized">The notarized statement</a></li>
+<li><a href="#finding">How to find a hearing date</a></li>
+<li><a href="#contacts">Who to contact</a></li>
+<li><a href="#authority">Legal authority</a></li>
+</ol>
+</div>
+
+<hr class="section-rule">
+<h2 class="section-head" id="two-tracks">Why there are two tracks</h2>
+
+<p>A code case begins the same way in both: an inspector observes a condition, and the City issues a <strong>Notice of Violation</strong> with a compliance deadline. What happens when that deadline passes is where the paths divide.</p>
+
+<p>The <strong>administrative hearing</strong> track treats the violation as an offence. The City writes an administrative citation, and a hearing officer decides one narrow question: was this property in violation of a particular code section on the day the citation was written? If the answer is yes, the officer assesses a money penalty against <em>the person named on the citation</em>. The City's own guidance is explicit that these cases run against the individual named, not against the property. A citation does not repair a house, and a hearing officer cannot order one repaired.</p>
+
+<p>The <strong>Building and Standards Commission</strong> track treats the building as the problem. The Commission is a quasi-judicial body that hears cases about substandard and dangerous structures, and its orders attach to the premises: it can order a building vacated, its occupants relocated, and the structure repaired, secured or demolished, with a civil penalty that accrues every week until the work is done. If the owner does not comply, the City can do the work itself and recover the cost as a lien against the land.</p>
+
+<div class="evidence-box">
+<div class="evidence-box__label evidence-box__label--confirmed">The practical difference</div>
+<p>An administrative hearing produces a bill. The Building and Standards Commission produces a deadline with teeth behind it. For a house that has been gutted and empty for close to a decade, the second track is the one that can actually change the condition of the property — which is why the Commission referral matters more than the six citations, even though the citations came first.</p>
+</div>
+
+<p>Running both is normal and deliberate. The citations establish a documented, adjudicated finding that the violations were real on specific dates, which is useful evidence when the Commission later asks how long the condition has persisted and whether the owner has responded to anything. They reinforce each other.</p>
+
+<hr class="section-rule">
+<h2 class="section-head" id="compare">The two tracks side by side</h2>
+
+<div class="comp-table-wrap">
+<table class="comp-table">
+<thead><tr><th style="width:21%"></th><th style="width:39.5%">Administrative hearing</th><th style="width:39.5%">Building and Standards Commission</th></tr></thead>
+<tbody>
+<tr><td><strong>Case prefix in City records</strong></td><td class="mono">&hellip; CL — sub type "Administrative Hearing", project named AHCT#</td><td class="mono">&hellip; CL — sub type "BSC"</td></tr>
+<tr><td><strong>Who decides</strong></td><td>A single administrative hearing officer</td><td>A commission of nine voting members, plus the Fire Marshal <em>ex officio</em></td></tr>
+<tr><td><strong>Question decided</strong></td><td>Was the property in violation of a cited code section on the date the citation was issued?</td><td>Is the structure substandard or dangerous, and what must be done about it?</td></tr>
+<tr><td><strong>Runs against</strong></td><td>The person named on the citation</td><td>The property, and so its owner and lienholders of record</td></tr>
+<tr class="highlight-row"><td><strong>What it can order</strong></td><td>A money penalty plus an administrative fee set by Council. It cannot order repairs.</td><td>Vacate, relocate occupants, repair, secure or demolish, and a civil penalty. Non-compliance can lead to City demolition and a lien.</td></tr>
+<tr><td><strong>When &amp; where</strong></td><td>Wednesday, Thursday and Friday at 9&nbsp;a.m. and 1&nbsp;p.m., 6310 Wilhelmina Delco Dr. Phone and Microsoft Teams options exist for the cited party.</td><td>Typically the fourth Wednesday of the month at 6:30&nbsp;p.m., Permitting and Development Center, 6310 Wilhelmina Delco Dr., Room 1405. The posted agenda controls.</td></tr>
+<tr><td><strong>Open to the public?</strong></td><td>Yes — the City says members of the public and media are welcome at all administrative hearings.</td><td>Yes. It is a posted public meeting, also streamed on ATXN.</td></tr>
+<tr class="highlight-row"><td><strong>May a neighbor speak?</strong></td><td><strong>No.</strong> The City states the public "is not a permitted participant" and that the ordinance does not allow direct testimony from interested parties, neighbors or members of the public. A <strong>notarized statement</strong> is the route in.</td><td><strong>Yes.</strong> Up to three minutes per speaker per item, in person or by telephone. Remote speakers must register by noon the day before.</td></tr>
+<tr><td><strong>Decision timing</strong></td><td>Written order within seven business days of the hearing</td><td>Order adopted at the meeting; the written order is mailed to the owner</td></tr>
+<tr><td><strong>Typical compliance window</strong></td><td>None — the penalty is the outcome. The violation must still be cleared or the property can be cited again.</td><td>45 days is the common figure; 60 and 90 days have both been ordered in 2026 cases.</td></tr>
+<tr><td><strong>Penalty structure</strong></td><td>Set by the hearing officer, and may differ from the published pay-in-lieu amount. For an IPMC violation (25-12-211) the pay-in-lieu schedule is $250 first, $500 second, $750 third or more.</td><td>A civil penalty accruing per week from the day after the compliance window closes until compliance. Recent orders have run from $250 to $1,000 per week.</td></tr>
+<tr><td><strong>Appeal</strong></td><td>The cited party only, and only if they attended. Petition the Clerk of the Municipal Court before the 31st day after the order is filed with the City Clerk, with a non-refundable fee.</td><td>Owner, lienholder or mortgagee of record files a verified petition in district court within 30 days of delivery of the final decision. Review is limited to the substantial evidence rule.</td></tr>
+<tr><td><strong>If nobody appears</strong></td><td>A default judgment may be entered — a liable finding plus penalty and fee.</td><td>The Commission may hear the case and issue its order regardless.</td></tr>
+<tr><td><strong>Staff contact</strong></td><td>Code Compliance Administrative Hearing Team &middot; <span class="kv">512-974-9167</span></td><td>Melanie Alley, staff liaison &middot; <span class="kv">512-974-2679</span></td></tr>
+</tbody>
+</table>
+</div>
+
+<hr class="section-rule">
+<h2 class="section-head" id="flow">The process, in one diagram</h2>
+
+<p>Both tracks start from the same notice of violation and run in parallel. The band across the bottom shows the only two points at which someone who is not the owner can put something in front of the decision-maker.</p>
+
+<div class="flow-wrap">
+<svg viewBox="0 0 900 690" role="img" aria-labelledby="flowTitle flowDesc" xmlns="http://www.w3.org/2000/svg">
+<title id="flowTitle">Flow of an Austin property-maintenance case through the administrative hearing and Building and Standards Commission tracks</title>
+<desc id="flowDesc">A notice of violation whose deadline expires splits into two parallel tracks. The administrative hearing track runs: administrative citation issued, ten business days to pay, unpaid citations automatically docketed, notice of hearing mailed to the owner of record, hearing before a hearing officer, written order within seven business days, penalty and fee if liable, appeal to municipal court within 31 days. The Building and Standards Commission track runs: case referred by Code Case Review and Escalations staff, notice to owner and lienholders of record, public hearing on the fourth Wednesday, order to repair, secure, vacate or demolish with a compliance window of 45 to 90 days, weekly civil penalty accruing after the window, and on non-compliance City demolition with costs recovered as a lien, with appeal by verified petition to district court within 30 days. The public may observe the administrative hearing and submit a notarized statement, and may speak for three minutes at the Commission.</desc>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6e6e6e"/></marker>
+<marker id="arA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8b2500"/></marker>
+<marker id="arB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f6f3f"/></marker>
+</defs>
+<style>
+.bx{fill:#fff;stroke:#d4d0c8;stroke-width:1.2}
+.bxA{fill:#fff;stroke:#8b2500;stroke-width:1.4}
+.bxB{fill:#fff;stroke:#1f6f3f;stroke-width:1.4}
+.bxTop{fill:#f3f1ec;stroke:#1a1a1a;stroke-width:1.5}
+.bxEnd{fill:#fdf8e8;stroke:#c9a227;stroke-width:1.4}
+.bxPub{fill:#eef4ee;stroke:#4a7c59;stroke-width:1.3}
+.t{font-family:'DM Sans',sans-serif;font-size:12.5px;fill:#1a1a1a}
+.tb{font-family:'DM Sans',sans-serif;font-size:12.5px;font-weight:700;fill:#1a1a1a}
+.ts{font-family:'DM Sans',sans-serif;font-size:10.5px;fill:#6e6e6e}
+.hd{font-family:'Playfair Display',Georgia,serif;font-size:15px;font-weight:800}
+.lb{font-family:'DM Sans',sans-serif;font-size:9.5px;font-weight:700;letter-spacing:.09em;text-transform:uppercase}
+.trk{font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:.11em}
+.ln{stroke:#6e6e6e;stroke-width:1.3;fill:none}
+.lnA{stroke:#8b2500;stroke-width:1.5;fill:none}
+.lnB{stroke:#1f6f3f;stroke-width:1.5;fill:none}
+</style>
+
+<rect class="bxTop" x="300" y="8" width="300" height="46" rx="4"/>
+<text class="tb" x="450" y="27" text-anchor="middle">Notice of Violation issued</text>
+<text class="ts" x="450" y="43" text-anchor="middle">Inspector cites the conditions &middot; compliance deadline set</text>
+
+<path class="ln" d="M450,54 V76" marker-end="url(#ar)"/>
+<rect class="bxTop" x="316" y="78" width="268" height="34" rx="4"/>
+<text class="tb" x="450" y="100" text-anchor="middle">Deadline expires without compliance</text>
+
+<path class="lnA" d="M450,112 V128 H200 V152" marker-end="url(#arA)"/>
+<path class="lnB" d="M450,112 V128 H700 V152" marker-end="url(#arB)"/>
+
+<rect x="62" y="130" width="276" height="22" fill="#fff"/>
+<rect x="562" y="130" width="276" height="22" fill="#fff"/>
+<text class="trk" x="200" y="146" text-anchor="middle" fill="#8b2500">TRACK A &middot; ADMINISTRATIVE HEARING</text>
+<text class="trk" x="700" y="146" text-anchor="middle" fill="#1f6f3f">TRACK B &middot; BUILDING &amp; STANDARDS</text>
+
+<rect class="bxA" x="62" y="156" width="276" height="42" rx="4"/>
+<text class="tb" x="200" y="173" text-anchor="middle">Administrative citation issued</text>
+<text class="ts" x="200" y="189" text-anchor="middle">One citation per violation &middot; opens a CL case</text>
+<path class="lnA" d="M200,198 V218" marker-end="url(#arA)"/>
+
+<rect class="bxA" x="62" y="220" width="276" height="42" rx="4"/>
+<text class="t" x="200" y="237" text-anchor="middle">10 business days to pay in lieu</text>
+<text class="ts" x="200" y="253" text-anchor="middle">Paying takes it off the docket &middot; not an admission</text>
+<path class="lnA" d="M200,262 V282" marker-end="url(#arA)"/>
+
+<rect class="bxA" x="62" y="284" width="276" height="42" rx="4"/>
+<text class="tb" x="200" y="301" text-anchor="middle">Unpaid &#8594; docketed automatically</text>
+<text class="ts" x="200" y="317" text-anchor="middle">Hearing team sets it as schedule allows</text>
+<path class="lnA" d="M200,326 V346" marker-end="url(#arA)"/>
+
+<rect class="bxA" x="62" y="348" width="276" height="42" rx="4"/>
+<text class="t" x="200" y="365" text-anchor="middle">Notice of Hearing mailed</text>
+<text class="ts" x="200" y="381" text-anchor="middle">To the owner in county records &middot; regular + certified</text>
+<path class="lnA" d="M200,390 V410" marker-end="url(#arA)"/>
+
+<rect class="bxA" x="62" y="412" width="276" height="42" rx="4"/>
+<text class="tb" x="200" y="429" text-anchor="middle">Hearing before a hearing officer</text>
+<text class="ts" x="200" y="445" text-anchor="middle">Wed&ndash;Fri, 9 a.m. or 1 p.m. &middot; quasi-judicial</text>
+<path class="lnA" d="M200,454 V474" marker-end="url(#arA)"/>
+
+<rect class="bxA" x="62" y="476" width="276" height="42" rx="4"/>
+<text class="t" x="200" y="493" text-anchor="middle">Written order within 7 business days</text>
+<text class="ts" x="200" y="509" text-anchor="middle">Liable &#8594; penalty + Council-set fee</text>
+<path class="lnA" d="M200,518 V538" marker-end="url(#arA)"/>
+
+<rect class="bxEnd" x="62" y="540" width="276" height="46" rx="4"/>
+<text class="t" x="200" y="557" text-anchor="middle">Appeal: Municipal Court, by day 31</text>
+<text class="ts" x="200" y="573" text-anchor="middle">Cited party only, and only if they attended</text>
+
+<rect class="bxB" x="562" y="156" width="276" height="42" rx="4"/>
+<text class="tb" x="700" y="173" text-anchor="middle">Case referred to the Commission</text>
+<text class="ts" x="700" y="189" text-anchor="middle">By CRED staff &middot; opens a BSC case</text>
+<path class="lnB" d="M700,198 V218" marker-end="url(#arB)"/>
+
+<rect class="bxB" x="562" y="220" width="276" height="42" rx="4"/>
+<text class="t" x="700" y="237" text-anchor="middle">Notice to owner and lienholders</text>
+<text class="ts" x="700" y="253" text-anchor="middle">Record notice is what makes the lien stick</text>
+<path class="lnB" d="M700,262 V282" marker-end="url(#arB)"/>
+
+<rect class="bxB" x="562" y="284" width="276" height="42" rx="4"/>
+<text class="tb" x="700" y="301" text-anchor="middle">Public hearing &middot; 4th Wednesday</text>
+<text class="ts" x="700" y="317" text-anchor="middle">6:30 p.m. &middot; posted agenda &middot; streamed on ATXN</text>
+<path class="lnB" d="M700,326 V346" marker-end="url(#arB)"/>
+
+<rect class="bxB" x="562" y="348" width="276" height="42" rx="4"/>
+<text class="tb" x="700" y="365" text-anchor="middle">Order: repair, secure, vacate, demolish</text>
+<text class="ts" x="700" y="381" text-anchor="middle">Compliance window, commonly 45 days</text>
+<path class="lnB" d="M700,390 V410" marker-end="url(#arB)"/>
+
+<rect class="bxB" x="562" y="412" width="276" height="42" rx="4"/>
+<text class="t" x="700" y="429" text-anchor="middle">Civil penalty accrues weekly</text>
+<text class="ts" x="700" y="445" text-anchor="middle">From the day after the window closes</text>
+<path class="lnB" d="M700,454 V474" marker-end="url(#arB)"/>
+
+<rect class="bxB" x="562" y="476" width="276" height="42" rx="4"/>
+<text class="tb" x="700" y="493" text-anchor="middle">Non-compliance &#8594; City may demolish</text>
+<text class="ts" x="700" y="509" text-anchor="middle">Costs and penalty recovered as a lien on the land</text>
+<path class="lnB" d="M700,518 V538" marker-end="url(#arB)"/>
+
+<rect class="bxEnd" x="562" y="540" width="276" height="46" rx="4"/>
+<text class="t" x="700" y="557" text-anchor="middle">Appeal: district court, within 30 days</text>
+<text class="ts" x="700" y="573" text-anchor="middle">Verified petition &middot; substantial evidence review</text>
+
+<line x1="450" y1="150" x2="450" y2="596" stroke="#d4d0c8" stroke-width="1" stroke-dasharray="3 5"/>
+
+<rect class="bxPub" x="62" y="614" width="776" height="64" rx="4"/>
+<text class="lb" x="450" y="633" text-anchor="middle" fill="#4a7c59">WHERE THE NEIGHBOURHOOD FITS</text>
+<text class="t" x="200" y="653" text-anchor="middle">Attend and observe &#8212; but no testimony.</text>
+<text class="tb" x="200" y="669" text-anchor="middle">Submit a notarized statement.</text>
+<text class="t" x="700" y="653" text-anchor="middle">Speak up to three minutes, per item.</text>
+<text class="ts" x="700" y="669" text-anchor="middle">Register by noon the day before to call in.</text>
+</svg>
+<div class="flow-cap">Both tracks proceed from the same notice. Dashed line marks the division: nothing decided on one side is an appeal of, or a precondition to, the other.</div>
+</div>
+
+<hr class="section-rule">
+<h2 class="section-head" id="track-a">Track A — the administrative hearing</h2>
+
+<div class="track">
+<div class="track__k">Track A</div>
+<div class="track__t">Administrative adjudication</div>
+<div class="track__sub">City Code Chapter 2-13 &middot; Ordinance No. 20170413-002 &middot; One hearing officer &middot; Decides liability for a citation, not the fate of a building</div>
+
+<ol class="steps">
+<li><span class="st-meta">Step 1 &middot; The citation</span><strong>The City issues an administrative citation.</strong> Each citation covers one violation of one code section, so a single property can generate several at once. In the City's permit system each citation opens its own case with a <span class="kv">CL</span> suffix and a project name beginning <span class="kv">AHCT#</span>.</li>
+
+<li><span class="st-meta">Step 2 &middot; Ten business days</span><strong>The cited party may pay in lieu of a hearing.</strong> Payment must be received within ten business days. Paying removes the citation from the hearing docket and, the City states, is not an admission of guilt. The City's own pages give two different starting points for this clock — the date the citation was issued in one place, the violation date in another — and do not reconcile them.</li>
+
+<li><span class="st-meta">Step 3 &middot; The docket</span><strong>If it is not paid, the hearing is scheduled automatically.</strong> The Code Compliance Administrative Hearing Team sets the date; nobody requests a hearing and no one can walk in and ask for one. The City schedules as docket availability allows, which is the stage at which a case can sit for weeks.</li>
+
+<li><span class="st-meta">Step 4 &middot; Notice</span><strong>A Notice of Administrative Hearing goes out by regular and certified mail</strong> to the owner listed in county property records, giving date, time and place. A courtesy copy may be posted at the property. The City relies on county records and says it is the county clerk, not the City, who must correct an owner name or mailing address — so a stale or evasive record in the county file becomes the City's service problem.</li>
+
+<li><span class="st-meta">Step 5 &middot; The hearing</span><strong>A quasi-judicial proceeding before one hearing officer.</strong> Hearings sit Wednesday, Thursday and Friday at 9&nbsp;a.m. and 1&nbsp;p.m. at 6310 Wilhelmina Delco Dr. The cited party may appear in person, by phone, or by Microsoft Teams, but must arrange remote access at least seven business days ahead. Arriving thirty minutes or more late counts as a no-show. The single question is whether the property was in violation on the date the citation was issued.</li>
+
+<li><span class="st-meta">Step 6 &middot; Evidence</span><strong>The cited party emails evidence ahead of time</strong> — documents, permits, photographs, receipts — and it is placed in the hearing case packet given to the officer. The City publishes no deadline for this. The cited party may also require the assigned inspector to attend, if they ask at least seven business days before the hearing. Anyone may request a copy of the City's evidence.</li>
+
+<li><span class="st-meta">Step 7 &middot; The order</span><strong>A written order follows within seven business days.</strong> The officer may announce the outcome in the room, but the written order is what counts, and it is filed with the City Clerk. A liable finding states the penalty, adds an administrative fee set by Council, and sets out appeal rights. The hearing penalty is set by the officer and may differ from the published pay-in-lieu amount. A not-liable finding carries no penalty and no fee. Either way, the violation still has to be cleared or the property can simply be cited again.</li>
+
+<li><span class="st-meta">Step 8 &middot; Default</span><strong>If the cited party does not appear, a default judgment may be entered</strong> — a liable finding, plus penalty and fee. Critically, a party who did not attend is <em>not</em> entitled to an appeal.</li>
+
+<li><span class="st-meta">Step 9 &middot; Appeal and collection</span><strong>Appeal is to the Municipal Court, before the 31st day</strong> after the order is filed with the City Clerk, by petition to the Clerk of the Municipal Court with a non-refundable filing fee. If a penalty goes unpaid, the City may send a demand letter and may sue the individual named on the citation to collect it.</li>
+</ol>
+</div>
+
+<div class="callout">
+<div class="callout__label">The limit of this track</div>
+<p>Nothing in Chapter 2-13 makes anyone fix a house. A hearing officer can find that the violation existed and attach a price to it. If the owner pays — or ignores the bill and lets the City chase it in civil court — the building is exactly as it was. That is the gap the Building and Standards Commission exists to close.</p>
+</div>
+
+<hr class="section-rule">
+<h2 class="section-head" id="track-b">Track B — the Building and Standards Commission</h2>
+
+<div class="track track--b">
+<div class="track__k">Track B</div>
+<div class="track__t">Building and Standards Commission</div>
+<div class="track__sub">Texas Local Government Code Ch.&nbsp;54 Subch.&nbsp;C and Ch.&nbsp;214 Subch.&nbsp;A &middot; City Code Ch.&nbsp;25-12 Art.&nbsp;9 (International Property Maintenance Code) and §&nbsp;2-1-122 &middot; Nine voting members plus the Fire Marshal <em>ex officio</em></div>
+
+<ol class="steps">
+<li><span class="st-meta">Step 1 &middot; Referral</span><strong>Staff refer the case to the Commission.</strong> Austin's Code Case Review and Escalations group coordinates between the department and the Commission, holds pre-hearing meetings and issues failure-to-comply letters. The referral opens a case in the City's system with the sub type <span class="kv">BSC</span>, and the case sits in <em>Pending</em> status until it is placed on an agenda.</li>
+
+<li><span class="st-meta">Step 2 &middot; Notice</span><strong>Notice goes to the owner and to lienholders and mortgagees of record.</strong> This step is not merely procedural: under Chapter 214 the City's eventual lien ranks only behind tax liens <em>if</em> each mortgagee and lienholder was given notice and an opportunity to repair, secure or demolish. Skip the notice and the lien is subordinate to any previously recorded bona fide mortgage. Notice also fixes who has standing to appeal.</li>
+
+<li><span class="st-meta">Step 3 &middot; The agenda</span><strong>The case is posted on a public agenda.</strong> Agendas and backup material are published through the City Clerk's boards and commissions pages and the City's document system. The standing agenda language states that the Commission "may issue an order to vacate, relocate occupants, repair, demolish, or secure the premises; and may assess civil penalties," and for a returning case, that it may assess or modify a civil penalty.</li>
+
+<li><span class="st-meta">Step 4 &middot; The hearing</span><strong>A public hearing, typically the fourth Wednesday at 6:30&nbsp;p.m.</strong> at the Permitting and Development Center, 6310 Wilhelmina Delco Dr., Room 1405. Meetings are streamed on ATXN. Staff present the case history and photographs; the owner may appear and respond; the public may comment. The Commission can also continue a case to a later meeting rather than decide it, which is a common outcome when an owner appears and promises a plan.</li>
+
+<li><span class="st-meta">Step 5 &middot; The order</span><strong>The Commission votes an order with a compliance window and a penalty.</strong> Forty-five days is the figure that recurs most often, with the civil penalty beginning to accrue on the 46th day from the date the order is mailed and continuing until compliance. Both 60-day and 90-day windows have been ordered in 2026 cases, and weekly penalties in recent Austin orders have ranged from $250 to $1,000. The Commission can also come back later and reduce or forgive accrued penalties once an owner demonstrates compliance — it has done so repeatedly.</li>
+
+<li><span class="st-meta">Step 6 &middot; Non-compliance</span><strong>If the deadline passes, the City can act on the property itself.</strong> Commission orders have authorised the Code Official to proceed with demolition if compliance was not achieved, with the City recovering its costs. Under Chapter 214 the City imposes a lien on the land to secure repair, removal or demolition expenses or the civil penalty — unless the property is a constitutionally protected homestead — and records a notice of that lien with the county clerk.</li>
+
+<li><span class="st-meta">Step 7 &middot; Appeal</span><strong>Appeal is to district court, not to Council.</strong> An owner, lienholder or mortgagee of record who is aggrieved files a verified petition in district court setting out the grounds on which the decision is illegal, within 30 days of delivery of the final decision. Review is limited to the substantial evidence rule — the court asks whether the record supports the Commission, not whether it would have decided the same way. An order not challenged in time becomes final, and the issuance of a writ does not by itself stay the order.</li>
+</ol>
+</div>
+
+<div class="evidence-box">
+<div class="evidence-box__label evidence-box__label--confirmed">Why the homestead point matters here</div>
+<p>Chapter 214's lien exemption is for a homestead protected by the Texas Constitution. 7609 Creekbluff Dr is titled to a limited liability company and has been unoccupied for years, which is a different posture from a family home in distress. The neighborhood's reading is that a lien for repair, demolition or penalty costs is therefore available to the City on this property — but that is the HOA's reading of the statute, not a determination anyone has made, and it is the kind of question City legal staff would have to answer.</p>
+</div>
+
+<div class="callout">
+<div class="callout__label">Where published sources disagree</div>
+<p><strong>Meeting date.</strong> The City's Commission page says "typically fourth Wednesday of the month" at 6:30&nbsp;p.m. and tells readers to confirm on the agenda. The schedule of meeting dates carried alongside it is not always a fourth Wednesday. Always read the posted agenda.</p>
+<p><strong>Room address.</strong> Agendas give Room 1405 at 6310 Wilhelmina Delco Drive; some minutes give 1610 Wilhelmina Delco Drive for the same room. The agenda for the specific meeting is the document to trust.</p>
+<p><strong>Compliance windows and penalties.</strong> The 45-day, $250-to-$1,000-per-week figures here are drawn from actual 2026 Austin orders, not from a published schedule. They indicate the range the Commission works in; they do not predict any particular order.</p>
+</div>
+
+<hr class="section-rule">
+<h2 class="section-head" id="public">Where the public is allowed to speak</h2>
+
+<p>This is the part most worth getting right, because the two tracks are opposites and it is easy to show up to the wrong one expecting to be heard.</p>
+
+<h3 class="sub-head">At an administrative hearing: observe, do not expect to testify</h3>
+
+<p>The City is direct about this. Members of the public and media are welcome to attend all administrative hearings — to observe, contact the Administrative Hearing Coordinator for dates and times, and media are asked to give 24 hours' notice. But the same page states the hearings "are open to the public however, the public is not a permitted participant," and that the governing ordinance does not allow direct testimony from interested parties, neighbors or members of the public.</p>
+
+<p>One door is open, and it is a real one. The City's published guidance states that hearing officers <strong>will accept a notarized statement</strong> related to a particular property, sent by U.S. mail or email to Austin Development Services. That is the mechanism by which a neighbor's or an association's account of a property reaches the officer who decides the case — not from the podium, but in the file.</p>
+
+<h3 class="sub-head">At the Commission: three minutes, and it counts</h3>
+
+<p>The Commission is a posted public meeting of a quasi-judicial body, and public comment is part of it. The standing agenda language provides that speakers may register to speak on an item once, in person or remotely, and will be allowed up to three minutes. Separately, for matters not on the agenda, the first five speakers signed up before the meeting is called to order each get three minutes.</p>
+
+<p>Remote participation by telephone requires registration <strong>no later than noon the day before the meeting</strong>, arranged through the Commission's staff liaison. In-person speakers sign up at the meeting, but arriving early enough to register before the gavel is the difference between speaking and watching.</p>
+
+<div class="evidence-box">
+<div class="evidence-box__label evidence-box__label--confirmed">Neighbours have moved Austin BSC cases before</div>
+<p>In 2026 the Commission took up a long-decaying house on Westover Road after neighbours urged demolition, with a staff recommendation carrying a $250-per-week penalty. The Commission continued that case rather than ordering demolition outright — which is itself the lesson. Public comment is heard and it shapes the record, but the Commission's instinct is to give an owner who engages another window. Persistence across more than one meeting is the norm, not a sign of failure. The neighborhood's note on that case is published as <a href="exhibits/bryker-woods-precedent.html">Exhibit L</a>.</p>
+</div>
+
+<hr class="section-rule">
+<h2 class="section-head" id="notarized">The notarized statement</h2>
+
+<p>Because a neighbor cannot testify at an administrative hearing, a notarized statement is the only way an account from outside the City and the owner reaches the hearing officer. It is worth treating as a document of record rather than a letter.</p>
+
+<p>A notarized statement is not sworn testimony and not an affidavit of ownership — it is a signed, dated factual account whose signature a notary has witnessed and certified. What the notary attests is that the person who signed is who they say they are. What gives the statement weight is everything else: dates, specificity, and the fact that it says only what the signer personally observed.</p>
+
+<h3 class="sub-head">What makes one useful</h3>
+<ul class="checklist">
+<li><strong>First-hand observation, dated.</strong> What the signer saw, from where, and on what date. "The garage-elevation sheathing has been exposed to weather continuously since at least March 2024, as I observed on my walks past the property" is evidence. "The property is an eyesore" is not.</li>
+<li><strong>The condition, not the aesthetics.</strong> The tracks above decide code questions — structure, weather exposure, vermin, unsecured openings, unsanitary conditions. Statements about property values and neighborhood appearance invite the answer the department has given this neighborhood before: that it does not enforce appearance standards.</li>
+<li><strong>Duration above all.</strong> The one thing neighbors know that no inspector can document from a single visit is how long a condition has persisted. That is the most valuable thing a statement can establish.</li>
+<li><strong>Photographs, identified and dated.</strong> Attach them, label each one, and say who took it and when. Original files retain their date and location metadata; keep the originals.</li>
+<li><strong>The case numbers on the first page.</strong> Name every case the statement relates to, so it can be filed to all of them rather than one.</li>
+<li><strong>Nothing the signer cannot stand behind.</strong> No speculation about the owner's motives, no conclusions of law, no characterisation of City staff. The statement's strength is that every line of it is checkable.</li>
+</ul>
+
+<h3 class="sub-head">Signing as an association</h3>
+<p>An association's statement carries whatever authority the signer actually has, so it should say plainly who is signing and in what capacity — for example, the president of the association, signing on its behalf, with the date of the board action authorising it. A statement that recites a board vote and attaches a roster of the properties represented says something a single resident's letter cannot: that this is the settled position of the neighbourhood, not one neighbour's complaint. Texas notaries are widely available at banks, shipping stores and title offices; the signer must appear in person with photo identification and must not sign the document beforehand.</p>
+
+<div class="callout">
+<div class="callout__label">One statement, two destinations</div>
+<p>The same document can serve both tracks, but it has to be sent to both. For the <strong>administrative hearings</strong>, it goes to Austin Development Services' hearings mailbox or its mailing address, referencing each citation case number. For the <strong>Commission</strong>, it goes to the Commission's staff liaison as written backup, ideally well before the agenda for the meeting is finalised, and it does not replace showing up to speak — at the Commission you get both.</p>
+</div>
+
+<hr class="section-rule">
+<h2 class="section-head" id="finding">How to find a hearing date</h2>
+
+<p>Neither track publishes a searchable calendar of individual cases, so finding a date means asking the right person or watching the right page.</p>
+
+<ol class="steps" style="counter-reset:st">
+<li><span class="st-meta">For an administrative hearing</span><strong>Ask the Administrative Hearing Coordinator.</strong> The City's guidance tells members of the public who want to observe to contact the coordinator for dates and times. The hearing team's general line is <span class="kv">512-974-9167</span>, and the hearings mailbox is <span class="kv">DSDCREDAH@austintexas.gov</span>. The coordinator assigned to a particular case is recorded in the City's permit system against each citation case, under the case's process log.</li>
+<li><span class="st-meta">For the Commission</span><strong>Watch the posted agenda.</strong> Agendas, approved minutes and supporting documents for the Commission are published on the City Clerk's boards and commissions pages, and the backup material — which includes the staff case packet and photographs — is published through the City's document system. A case in <em>Pending</em> status has not been agendaed yet; the agenda is the first public confirmation that it will be heard.</li>
+<li><span class="st-meta">Either track</span><strong>Ask the council office.</strong> A district office can get a date from the department faster than a resident can, and asking in writing also creates a record that the question was asked.</li>
+<li><span class="st-meta">Either track</span><strong>Check the City's public permit and case search.</strong> Searching the property address in Austin Build + Connect shows every open case, its sub type, its status, and the staff member assigned to each process step — which is how the case numbers and assignments on <a href="hearings-status.html">the status page</a> were obtained.</li>
+</ol>
+
+<hr class="section-rule">
+<h2 class="section-head" id="contacts">Who to contact</h2>
+
+<p>These are the City's own published contacts for each track. Individual staff members are named where the City or its own case records name them as the assigned contact; direct personal email addresses are deliberately not reproduced here, and the department mailboxes below are the channels the City publishes for public use.</p>
+
+<div class="contact-grid">
+<div class="ccard">
+<div class="ccard__r">Track A &middot; Administrative hearings</div>
+<div class="ccard__n">Code Compliance Administrative Hearing Team</div>
+<div class="ccard__d">Austin Development Services (DSD CRED)<br><span class="kv">512-974-9167</span><br><span class="kv">DSDCREDAH@austintexas.gov</span><br>Hearings: 6310 Wilhelmina Delco Dr., Austin, TX 78752<br>Mail: DSD CRED &ndash; Administrative Hearings, COA-DSD-PDC, PO Box 1088, Austin, TX 78767-1088</div>
+</div>
+<div class="ccard">
+<div class="ccard__r">Track B &middot; Building and Standards Commission</div>
+<div class="ccard__n">Melanie Alley, staff liaison</div>
+<div class="ccard__d">Austin Development Services<br><span class="kv">512-974-2679</span><br><span class="kv">dsdcredbsc@austintexas.gov</span><br>Remote speaker registration closes at noon the day before the meeting<br>Executive liaison: Tracey Allen, <span class="kv">512-974-9191</span></div>
+</div>
+<div class="ccard">
+<div class="ccard__r">Appeals &middot; Track A</div>
+<div class="ccard__n">Clerk of the Municipal Court</div>
+<div class="ccard__d"><span class="kv">512-974-4800</span><br><span class="kv">Court@austintexas.gov</span><br>Petition before the 31st day after the order is filed with the City Clerk</div>
+</div>
+<div class="ccard">
+<div class="ccard__r">Accessibility &amp; translation</div>
+<div class="ccard__n">City of Austin ADA office</div>
+<div class="ccard__d"><span class="kv">512-974-3256</span><br>Sign language, Braille, large print and mobility access<br>Translation or accommodation at a hearing: request at least seven business days ahead through the hearing team</div>
+</div>
+</div>
+
+<hr class="section-rule">
+<h2 class="section-head" id="authority">Legal authority</h2>
+
+<dl class="defn">
+<dt>City Code Chapter 2-13 — Administrative Adjudication of Violations</dt>
+<dd>The ordinance basis for administrative citations and hearings. Section 2-13-21 governs appeal rights, including the rule that a party who did not attend the hearing is not entitled to an appeal.</dd>
+<dt>Ordinance No. 20170413-002</dt>
+<dd>Sets the hearing officer's duties — hearing and considering the evidence presented by the person charged, together with the presumptions and prima facie evidence the chapter establishes — and governs inspector attendance and penalty reduction for inability to pay.</dd>
+<dt>Texas Local Government Code Chapter 54, Subchapter C</dt>
+<dd>Quasi-judicial enforcement of health and safety ordinances: the statutory basis for the Commission itself. Section 54.032 lists what falls within its reach, including conditions that create breeding and living places for insects and rodents. Section 54.039 provides judicial review — a verified petition in district court within 30 days of delivery of the final decision, reviewed under the substantial evidence rule, with unchallenged orders becoming final.</dd>
+<dt>Texas Local Government Code Chapter 214, Subchapter A</dt>
+<dd>Municipal regulation of dangerous structures. Section 214.001 authorises orders to vacate, relocate, secure, repair or demolish, permits action on a vacant and unsecured building regardless of its structural condition, and establishes the lien for repair, removal or demolition expenses and civil penalties — exempting a constitutionally protected homestead, requiring the notice of lien to be recorded with the county clerk, and ranking the lien behind tax liens only where mortgagees and lienholders received notice and an opportunity to act.</dd>
+<dt>City Code Chapter 25-12, Article 9</dt>
+<dd>Austin's adoption of the International Property Maintenance Code, which supplies the substantive standards both tracks apply. Section 25-12-211 is the citable IPMC violation.</dd>
+<dt>City Code Section 2-1-122</dt>
+<dd>Establishes the Building and Standards Commission as a City board and sets its composition and duties.</dd>
+</dl>
+
+<div class="footnotes-section">
+<h2>Sources</h2>
+<ol class="footnotes">
+<li>City of Austin, "Attend Your Administrative Hearing" — scheduling, notice, location, public attendance, the notarized-statement provision, evidence submission, the seven-business-day order, pay-in-lieu schedule, default judgments, appeal to Municipal Court, and all hearing-team contacts and mailing addresses. <a href="https://www.austintexas.gov/page/attend-your-administrative-hearing">austintexas.gov/page/attend-your-administrative-hearing</a> (identical content at <a href="https://www.austintexas.gov/development-services/attend-your-administrative-hearing">/development-services/attend-your-administrative-hearing</a>).</li>
+<li>City of Austin, "Code Compliance Resources" — Administrative Hearings section, Chapter 2-13 and ordinance citations. <a href="https://www.austintexas.gov/department/code-compliance-resources">austintexas.gov/department/code-compliance-resources</a></li>
+<li>City of Austin, Building and Standards Commission — purpose, governing law, membership roster, meeting day, time and location, staff and executive liaisons, and links to agendas and minutes. <a href="https://www.austintexas.gov/bsc">austintexas.gov/bsc</a></li>
+<li>Building and Standards Commission agendas and minutes, 2026 — standing order language, three-minute speaker rule, noon-the-day-before remote registration, nine voting members plus Fire Marshal <em>ex officio</em>, Room 1405, and the compliance windows and weekly civil penalties quoted here. Published via the City Clerk's boards and commissions pages and the City's document system, <a href="https://services.austintexas.gov/edims/document.cfm?id=474010">services.austintexas.gov/edims</a>.</li>
+<li>Texas Local Government Code §§ 54.032, 54.035, 54.039 and § 214.001. <a href="https://statutes.capitol.texas.gov/Docs/LG/htm/LG.54.htm">Chapter 54</a> &middot; <a href="https://statutes.capitol.texas.gov/Docs/LG/htm/LG.214.htm">Chapter 214</a></li>
+<li><em>Harker Heights Condominiums, LLC v. City of Harker Heights</em>, Tex. App.—Corpus Christi–Edinburg, No. 13-17-00234-CV (2019), on the finality of unappealed Commission orders and the substantial evidence standard. <a href="https://law.justia.com/cases/texas/thirteenth-court-of-appeals/2019/13-17-00234-cv.html">law.justia.com</a></li>
+<li>Texas Municipal League, "Substandard Buildings Legal Q&amp;A," January 2024 — municipal practice under Chapters 54 and 214. <a href="https://www.tml.org/DocumentCenter/View/4168/Substandard-Buildings-01-2024-PDF">tml.org</a></li>
+<li>Austin Build + Connect public permit and case search, 7609 Creekbluff Dr, retrieved December 2, 2026 — case numbers, sub types, statuses and assigned staff. <a href="https://abc.austintexas.gov/web/permit/public-search-other">abc.austintexas.gov</a></li>
+</ol>
+</div>
+
+<div class="methodology">
+<h3>About this page</h3>
+<p>This is a reference page, maintained separately from the dispatches and timeline so that it can be corrected and relied on as the process becomes clearer. It describes the City of Austin's published procedures as they stood on December 2, 2026. It is compiled by a neighborhood association, not by the City, and it is not legal advice; it carries no authority and nothing in it should be relied on in place of the current notice, the posted agenda, or the staff contact for the track in question.</p>
+<p>Where the City's own published pages conflict, this page reports the conflict rather than resolving it. Where a figure comes from the pattern of recent decisions rather than from a published schedule — the compliance windows and weekly penalty amounts, in particular — that is said plainly at the point it appears.</p>
+<p>Corrections are welcome and will be made. City staff are named only where the City or its own public case records identify them as the assigned contact for a case or a process, and are identified by role as public employees acting in their official capacity; their direct personal email addresses are not reproduced here.</p>
+</div>
+
+</div></article>
+
+<footer class="site-footer"><div class="container">
+Public Interest Report &middot; A Bull Creek Neighborhood Investigation<br>
+Maintained by Mark Garcia, President, Bull Creek Home Owners Association &middot; Austin, Texas<br>
+Source records &amp; corrections: <a href="https://github.com/wavecentral/7609-Creekbluff-Dr">github.com/wavecentral/7609-Creekbluff-Dr</a>
+</div></footer>
+
+<script>
+(function(){var b=document.getElementById('progressBar');function u(){var h=document.documentElement,st=h.scrollTop||document.body.scrollTop,sh=(h.scrollHeight||document.body.scrollHeight)-h.clientHeight;b.style.width=(sh>0?(st/sh*100):0)+'%';}window.addEventListener('scroll',u,{passive:true});window.addEventListener('resize',u);u();})();
+</script>
+</body>
+</html>
